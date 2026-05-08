@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MauiApp2/MauiApp2.csproj" />
+  <Project Path="MauiTcpClient/MauiTcpClient.csproj" Id="3d6af824-21c3-4d72-bce7-19904f49e0f0">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

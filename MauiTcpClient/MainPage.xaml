@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiTcpClient.MainPage"
+             Title="TCP Client">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Entry x:Name="HostEntry"
+               Placeholder="Server address (localhost or IP)"/>
+
+        <Entry x:Name="PortEntry"
+               Placeholder="Port"
+               Keyboard="Numeric"/>
+
+        <Button Text="Connect"
+                Clicked="OnConnectClicked"/>
+
+        <Editor x:Name="LogEditor"
+                HeightRequest="250"
+                IsReadOnly="True"/>
+
+        <Entry x:Name="MessageEntry"
+               Placeholder="Message"/>
+
+        <Button Text="Send"
+                Clicked="OnSendClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>
